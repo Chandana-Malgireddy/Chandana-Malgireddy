@@ -50,12 +50,12 @@ I am passionate about applying software engineering and machine learning techniq
 
 ## 🏅 Certifications
 
-| Certification | Issuer | Year | Link |
-|----------------|---------|------|------|
-| **AZ-900: Microsoft Azure Fundamentals** | Microsoft | 2024 | [View Certificate](https://drive.google.com/file/d/1lb7yoJuh0RfSIu18zojdumw0OUF-pcey/view) |
-| **CLF-C02: AWS Certified Cloud Practitioner** | Amazon Web Services (AWS) | 2024 | [View Certificate](https://drive.google.com/file/d/1FkxDcsJcoAESeA1fQCQDvhGwQ2EWASZl/view) |
-| **SQL (Basic and Intermediate)** | HackerRank | 2023 | [View Certificate](https://drive.google.com/file/d/15eyvUQi-Er7rKQ6DQdgQZCU0Wy2nZhAC/view) |
-| **The Complete ASP.NET MVC 5 Course** | Udemy | 2023 | [View Certificate](https://drive.google.com/file/d/1Ik5DQy4qJ7EldBy9fUYzihgytXdZOCPw/view) |
-| **Goldman Sachs Software Engineering Job Simulation** | Forage | 2024 | [View Certificate](https://drive.google.com/file/d/1sL5kugCeENdFZLlq3cipvHV76m6Mh76u/view) |
+| Certification | Issuer | Link |
+|----------------|---------|------|
+| **AZ-900: Microsoft Azure Fundamentals** | Microsoft | [View Certificate](https://drive.google.com/file/d/1lb7yoJuh0RfSIu18zojdumw0OUF-pcey/view) |
+| **CLF-C02: AWS Certified Cloud Practitioner** | Amazon Web Services (AWS) | [View Certificate](https://drive.google.com/file/d/1FkxDcsJcoAESeA1fQCQDvhGwQ2EWASZl/view) |
+| **SQL (Basic and Intermediate)** | HackerRank | [View Certificate](https://drive.google.com/file/d/15eyvUQi-Er7rKQ6DQdgQZCU0Wy2nZhAC/view) |
+| **The Complete ASP.NET MVC 5 Course** | Udemy| [View Certificate](https://drive.google.com/file/d/1Ik5DQy4qJ7EldBy9fUYzihgytXdZOCPw/view) |
+| **Goldman Sachs Software Engineering Job Simulation** | Forage| [View Certificate](https://drive.google.com/file/d/1sL5kugCeENdFZLlq3cipvHV76m6Mh76u/view) |
 
 
