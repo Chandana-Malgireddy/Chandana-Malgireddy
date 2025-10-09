@@ -48,3 +48,14 @@ I am passionate about applying software engineering and machine learning techniq
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chandana-malgireddy-97012a207/)
 
+## 🏅 Certifications
+
+| Certification | Issuer | Year | Link |
+|----------------|---------|------|------|
+| **AZ-900: Microsoft Azure Fundamentals** | Microsoft | 2024 | [View Certificate](https://learn.microsoft.com/en-us/users/your-verification-link) |
+| **CLF-C02: AWS Certified Cloud Practitioner** | Amazon Web Services (AWS) | 2024 | [View Certificate](https://aws.amazon.com/verification-link) |
+| **SQL (Basic and Intermediate)** | HackerRank | 2023 | [View Certificate](https://www.hackerrank.com/certificates/your-link) |
+| **The Complete ASP.NET MVC 5 Course** | Udemy | 2023 | [View Certificate](https://www.udemy.com/certificate/your-link) |
+| **Goldman Sachs Software Engineering Job Simulation** | Forage | 2024 | [View Certificate](https://www.theforage.com/your-link) |
+
+
