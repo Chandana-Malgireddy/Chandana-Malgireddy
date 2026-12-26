@@ -1,48 +1,92 @@
-# 👋 Hi, I’m Chandana Malgireddy
+
+# 👋 Hi, I'm Chandana Malgireddy
 
 ## Current Role
-**.NET Full Stack Developer | AI/ML Enthusiast<br>**
-**Currently working on AI-powered financial chatbots and fraud detection using Supervised and Reinforcement Learning.**
+
+**AI/ML Engineer | Generative AI | Agentic AI | Multimodal AI**
+
+🔬 AI/ML Research Intern at the ACL Lab, University of Texas at Arlington.
+
+🎓 M.S. in Computer Science | 2+ years of professional software engineering experience.
+
+🚀 Building LLM-powered applications, RAG pipelines, intelligent AI agents, and multimodal AI systems.
+
+🔍 Currently researching multimodal animal behavior analysis, acoustic feature extraction, and model evaluation.
 
 ## Skills & Technologies
 
-### Languages / Frameworks
+### Programming Languages
 
-[![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)](https://angular.io/)
-[![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-8.0)
-[![MS SQL](https://img.shields.io/badge/MS%20SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### Tools / Technologies
+### Generative AI & Agentic AI
 
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
-[![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)](https://www.postman.com/)
-[![REST API](https://img.shields.io/badge/REST%20API-009688?style=flat-square&logo=swagger&logoColor=white)](https://restfulapi.net/)
-[![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)](https://azure.microsoft.com/)
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-00897B?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-7B1FA2?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-6A1B9A?style=flat-square)
 
-### Data Science / Machine Learning
+### Machine Learning & Deep Learning
 
-[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
-[![Neural Networks](https://img.shields.io/badge/Neural%20Networks-333?style=flat-square)](https://en.wikipedia.org/wiki/Artificial_neural_network)
-[![NLP](https://img.shields.io/badge/NLP-6A1B9A?style=flat-square)](https://en.wikipedia.org/wiki/Natural_language_processing)
-[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/)
-[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Regression](https://img.shields.io/badge/Regression-1976D2?style=flat-square)](https://en.wikipedia.org/wiki/Regression_analysis)
-[![Classification](https://img.shields.io/badge/Classification-388E3C?style=flat-square)](https://en.wikipedia.org/wiki/Statistical_classification)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
+![CNNs](https://img.shields.io/badge/CNNs-455A64?style=flat-square)
+![Transformers](https://img.shields.io/badge/Transformers-FFB300?style=flat-square)
+![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-1565C0?style=flat-square)
+
+### NLP & Multimodal AI
+
+![NLP](https://img.shields.io/badge/NLP-6A1B9A?style=flat-square)
+![BERT](https://img.shields.io/badge/BERT-4285F4?style=flat-square)
+![CLIP](https://img.shields.io/badge/CLIP-412991?style=flat-square)
+![VLMs](https://img.shields.io/badge/Vision_Language_Models-8E24AA?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-0277BD?style=flat-square)
+![Audio Processing](https://img.shields.io/badge/Audio_Processing-00897B?style=flat-square)
+
+### Data Engineering & Vector Search
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-7B1FA2?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-00897B?style=flat-square)
+![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-455A64?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+
+### Cloud & Software Engineering
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=swagger&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ## About Me
 
-I am passionate about applying software engineering and machine learning techniques to solve real-world problems. My academic background is complemented by hands-on experience with modern frameworks, cloud technologies, and data science tools.
+I'm an AI/ML Engineer with an M.S. in Computer Science from the University of Texas at Arlington and over two years of professional software engineering experience.
+
+My work focuses on building intelligent AI systems using Large Language Models, Retrieval-Augmented Generation, agentic workflows, and multimodal learning. I combine machine learning expertise with backend engineering and cloud technologies to develop scalable, reliable, and data-driven applications.
+
+Currently, I contribute to multimodal AI research at the ACL Lab, focusing on audio-video data processing, acoustic feature extraction, animal behavior analysis, and model evaluation.
+
+- 🤖 Generative AI, LLM applications, and autonomous AI agents
+- 🔍 Retrieval-Augmented Generation and multimodal semantic search
+- 🧠 Machine learning, deep learning, and model evaluation
+- 🔬 Vision-language models and adversarial robustness
+- ☁️ Backend engineering, cloud integration, and AI deployment
+- 💼 Open to AI/ML Engineering, Applied AI, Generative AI, and Research Engineering opportunities
 
 ## Connect with Me
 
